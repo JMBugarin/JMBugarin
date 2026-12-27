@@ -14,8 +14,8 @@
 | [Pacer](https://github.com/JMBugarin/pacer) | Predicts which cached prompt blocks an LLM server will reuse. In simulation, it beat the best tuned heuristic in [13 of 16 cases](https://github.com/JMBugarin/pacer/blob/main/docs/results.md). | Rust, Python, LightGBM | [Video](assets/pacer-demo.mp4) |
 | [Classmap Transit](https://github.com/JMBugarin/classmap-transit) | Ingests Santa Cruz METRO's live bus feeds into PostgreSQL and serves departures, bus positions and alerts to the Classmap web map from an AWS server. Fenced job leases stop a stalled worker from publishing stale data, and replays are deterministic. | Go, PostgreSQL, Docker, AWS EC2 | [Web map](https://jmbugarin.github.io/ucsc-campus-router-v2/) |
 | [TileLens](https://github.com/JMBugarin/tilelens) | Reads a Letter League board from the screen and shows the three highest-scoring plays. | Python, OpenCV, PySide6 | [Video](assets/tilelens-live.mp4) |
-| [Classmap](https://github.com/JMBugarin/ucsc-campus-router-v2) | Imports your class schedule and shows you where to find each classroom at UC Santa Cruz. | Flutter, Dart, React, MapLibre | [Video](assets/classmap-ios.mp4) |
-| Ethocal | I built the messaging, profile, and event screens for a sustainable shopping app. Our team won UC Riverside's DesignVerse hackathon. | Flutter, Dart | — |
+| [Classmap](https://github.com/JMBugarin/ucsc-campus-router-v2) | Imports your class schedule and shows you where to find each classroom at UC Santa Cruz. | React Native, Expo, React, MapLibre | [Original Flutter demo](assets/classmap-ios.mp4) |
+| Ethocal | I built the messaging, profile, and event screens for a sustainable shopping app. Our team won UC Riverside's DesignVerse hackathon. | React Native, Expo, Supabase | — |
 
 ## Skills
 
