@@ -15,7 +15,7 @@
 | [Parity](https://github.com/JMBugarin/parity) | Keeps a streaming LLM reply going when its server dies, by continuing it on another one. With vLLM on a CPU, [all 730 test replies](https://github.com/JMBugarin/parity/blob/main/docs/evidence/M1/VERIFICATION.md) matched the uninterrupted ones. | Go, vLLM, Kubernetes | — |
 | [Classmap Transit](https://github.com/JMBugarin/classmap-transit) | Ingests Santa Cruz METRO's live bus feeds into PostgreSQL and serves departures, bus positions and alerts to the Classmap web map from an AWS server. Fenced job leases stop a stalled worker from publishing stale data, and replays are deterministic. | Go, PostgreSQL, Docker, AWS EC2 | [Web map](https://jmbugarin.github.io/ucsc-campus-router-v2/) |
 | [TileLens](https://github.com/JMBugarin/tilelens) | Reads a Letter League board from the screen and lists the highest-scoring plays. Point at one to see it on the board, or click it and TileLens lays the tiles. You submit the turn yourself. | Python, OpenCV, PySide6 | [Video](assets/tilelens-live.mp4) |
-| [Classmap](https://github.com/JMBugarin/ucsc-campus-router-v2) | Imports your class schedule and shows you where to find each classroom at UC Santa Cruz. | React Native, Expo, React, MapLibre | [Original Flutter demo](assets/classmap-ios.mp4) |
+| [Classmap](https://github.com/JMBugarin/ucsc-campus-router-v2) | Imports your class schedule and shows you where to find each classroom at UC Santa Cruz. | React Native, Expo, React, MapLibre | [Video](assets/classmap-app.mp4) |
 | Ethocal | I built the messaging, profile, and event screens for a sustainable shopping app. Our team won UC Riverside's DesignVerse hackathon. The team has since moved the app to React Native. | Flutter, Dart | — |
 
 ## Skills
