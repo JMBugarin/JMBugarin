@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  I study computer science at UC Santa Cruz and minor in computer engineering.<br>
+  I study computer science at UC Santa Cruz.<br>
   My portfolio is at <a href="https://jmbugarin.github.io/portfolio/">jmbugarin.github.io/portfolio</a>.
 </p>
 
